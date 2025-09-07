@@ -1,0 +1,267 @@
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('https://assets.nflxext.com/ffe/siteui/vlv3/cb72daa5-bd8d-408b-b949-1eaef000c377/web/IN-en-20250825-TRIFECTA-perspective_a3209894-0b01-4ddb-b57e-f32165e20a3f_large.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+img {
+    padding-left: 1em;
+    height: 80px;
+    width: 80px;
+}
+
+.container {
+    width: 90%;
+    max-width: 450px;
+    padding: 2rem 1.5rem;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(5px);
+    color: white;
+    border-radius: 20px;
+    box-shadow: 4px 4px 18px black;
+}
+
+.container h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+} */
+
+/* Input fields */
+/* .container .input {
+    display: block;
+    padding: 12px;
+    background-color: rgba(0, 0, 0, 0.6);
+    border: 0.5px solid white;
+    border-radius: 5px;
+    width: 100%;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+input::placeholder {
+    color: white;
+    font-size: 15px;
+} */
+
+/* Buttons */
+/* .btn1, .btn2 {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: none;
+    margin-bottom: 1rem;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.btn1 {
+    background-color: red;
+    color: white;
+}
+
+.btn1:hover {
+    background-color: rgb(192, 2, 2);
+    cursor: pointer;
+    box-shadow: 2px 2px 8px red;
+}
+
+.btn2 {
+    background-color: rgba(152, 151, 151, 0.5);
+    color: white;
+}
+
+.btn2:hover {
+    opacity: 0.8;
+    cursor: pointer;
+    box-shadow: 2px 2px 8px rgb(104, 101, 101);
+} */
+/* 
+Links
+.container .a {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    color: white;
+}
+
+.container .a1 {
+    color: whitesmoke;
+    text-decoration: none;
+}
+
+h4 {
+    text-align: center;
+    margin: 10px 0;
+}
+
+.con {
+    padding: 1rem;
+} */
+
+
+
+/* Responsive adjustments */
+/* @media screen and (max-width: 768px) {
+    img {
+        height: 60px;
+        width: 60px;
+    }
+
+    .container {
+        padding: 1.5rem 1rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    img {
+        height: 50px;
+        width: 50px;
+    }
+
+    .container {
+        padding: 1rem;
+        border-radius: 10px;
+    }
+
+    .btn1, .btn2 {
+        font-size: 0.9rem;
+        padding: 10px;
+    }
+} */
+
+* {
+
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+body {
+    background-image: url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f562aaf4-5dbb-4603-a32b-6ef6c2230136/dh0w8qv-9d8ee6b2-b41a-4681-ab9b-8a227560dc75.jpg/v1/fill/w_1192,h_670,q_70,strp/the_netflix_login_background__canada__2024___by_logofeveryt_dh0w8qv-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6IlwvZlwvZjU2MmFhZjQtNWRiYi00NjAzLWEzMmItNmVmNmMyMjMwMTM2XC9kaDB3OHF2LTlkOGVlNmIyLWI0MWEtNDY4MS1hYjliLThhMjI3NTYwZGM3NS5qcGciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.LOYKSxIDqfPwWHR0SSJ-ugGQ6bECF0yO6Cmc0F26CQs');
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+
+img {
+    padding-left: 4em;
+    height: 150px;
+    width: 150px;
+    background-size: cover;
+
+
+}
+
+.container {
+    border: 1px solid white;
+    height:90vh;
+    width: 400px;
+    margin: 0px auto;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 4px 4px 18px black;
+
+
+}
+
+.container h1 {
+    padding-left: 50px;
+
+}
+
+.container .input {
+    padding: 15px;
+    background-color: rgba(0, 0, 0, 0.6);
+    border: 0.5px solid white;
+    border-radius: 5px;
+    width: 70%;
+    margin-left: 50px;
+    color: white;
+}
+
+input::placeholder {
+    color: white;
+    font-size: 15px;
+}
+
+.btn1 {
+    padding: 5px;
+    font-size: 10px;
+    margin-left: 50px;
+    width: 76%;
+    font-size: large;
+    border-radius: 5px;
+    border: none;
+    background-color: red;
+    color: white;
+    text-align: center;
+}
+
+h4 {
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.btn2 {
+    padding: 5px;
+    font-size: 10px;
+    margin-left: 50px;
+    width: 76%;
+    font-size: large;
+    border-radius: 5px;
+    border: none;
+    background-color: rgba(152, 151, 151, 0.5);
+    color: white;
+    text-align: center;
+}
+
+.container .a {
+    padding-left: 190px;
+    color: white;
+}
+
+.container .a1 {
+    color: whitesmoke;
+    text-decoration: none;
+
+}
+
+.con .h4 {
+    text-align: start;
+}
+
+.con {
+    padding: 50px;
+}
+
+.btn1:hover {
+    background-color: rgb(192, 2, 2);
+    cursor: pointer;
+    box-shadow: 2px 2px 8px red;
+}
+
+.btn2:hover {
+    opacity: 0.8;
+    cursor: pointer;
+    box-shadow: 2px 2px 8px rgb(104, 101, 101);
+}
+
+
